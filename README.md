@@ -137,6 +137,3 @@ npm test    # Vitest — advisor, mods, builds paths, …
 | `supabase/migrations/` | Schema + RLS for cars, builds, photos, edit_jobs |
 | `docs/screenshots/` | Images used by this README |
 
----
-
-<p align="center">Made by <b>Yooraj Gole</b></p>
